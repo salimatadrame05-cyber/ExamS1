@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compte </title>
+    <style>
+        section{
+            padding: 20px;
+            margin-left: 5px;
+        }
+        h4{
+            text-align: center;
+            padding: 5px;
+            background-color: lightgray;
+        }
+        input{
+            margin: 5px;
+            margin-left:80% ;
+            padding: 5px;
+            text-align-last: left;
+        }
+        .Info{
+            margin: 5px;
+            background-color: lightgrey;
+            padding: 2px;
+           
+        }
+        .Rouge{
+            color: red;
+            padding: 2px;
+            border-color: lightgrey;
+            margin-left: 20%;
+        }
+        .Blaze{
+            background-color: lightgrey;
+            padding: 2px;
+        }
+        .Sunshine{
+            background-color: lightgrey;
+            padding: 2px;
+        }
+        .Moon{
+            background-color: lightgrey;
+            padding: 2px;
+        }
+        .Couleur{
+            color: white;
+            background-color: rgb(18, 133, 178);
+            border-radius: 5px;
+            padding: 5px;
+            margin: 5px;
+           
+        }
+        .Diamont{
+            color: white;
+            background-color: rgb(31, 158, 31);
+            border-radius: 5px;
+            margin-left: 50%;
+            padding: 5px;
+        }
+        .Fin{
+            color: white;
+            background-color: rgb(236, 52, 52);
+            border-radius: 5px;
+            margin-right:25%;
+            padding: 5px;
+            margin: 5px;
+        }
+        .Star{
+            text-align: left;
+
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <h4>Création de votre compte d'accés</h4>
+        <ul class="Rouge">
+        <li>Tous les champs sont obligatoires</li>
+        <li>Le mot de passe doit contenir 8 caractères minimum avec un melange de chiffres et de lettres.</li>
+    </ul>
+    <fieldset>
+            <form action="">
+                <div>
+               <label for="Type d'identifiant">Type d'identifiant:</label>
+                <input type="text" placeholder="Type d'identifiant">
+                 <select class="Star">
+                    <option value="Sélectionnez le type d'identifiant">Séléctioner le type d'identfiant</option>
+                    <option value="Numero carte étudiants">Numéro carte étudiants</option>
+                    <option value="Numero CNI/Passeport">Numéro CNI/Passeport</option>
+                    <option value="INE">INE</option>
+                 </select>
+                </div>
+                 <div class="Info">
+                <label for="Votre identifiant">Votre identifiant:</label>
+                <input type="text" placeholder="Votre identifiant" required>
+            </div>
+            <div>
+                <label for="Nom">Nom:</label>
+                <input type="text" placeholder="Nom de famille" required>
+            </div>
+            <div class="Blaze">
+                <label for="Prénoms">Prénoms:</label>
+                <input type="text" placeholder="Prénoms" required>
+            </div>
+            <div>
+                <label for="Mot de passe">Mot de passe:</label>
+                <input type="text" placeholder="Mot de passe" required>
+            </div>
+            <div class="Sunshine">
+                <label for="Confirmation du mot de passe">Confirmation du mot de passe:</label>
+                <input type="text" placeholder="Confirmer votre mot de passe" required>
+            </div>
+            <div>
+                <label for="E-mail Personnel">E-mail Personnel:</label>
+                <input type="text" placeholder="E-mail Personnel" required>
+            </div>
+            <div class="Moon">
+                <label for="Captcha">Captcha:</label>
+                <input type="text" placeholder="Saisissez les caractères ci-dessous" required>
+            </div>
+        </form>
+            <div>
+                <button class="Couleur">Régénérer</button>
+            </div>
+        
+
+
+       
+
+    </fieldset>
+    <div>
+        <button class="Diamont">Valider</button>
+        <button class="Fin">Annuler</button>
+    </div>
+    </section>
+</body>
+</html>
